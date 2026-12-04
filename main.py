@@ -13,7 +13,7 @@ Modules and Libraries:
 
 """
 Author: Jieun Lee
-GitHub Link: https://github.com/jlee114-lab/cs1336-book-analyzer
+GitHub Link: https://github.com/jlee114-lab/cs1336-book--analyzer
 Project: Book Analyzer (CS I Project)
 Extra credit: I have fixed the bug in line no: 56 (changed text.lower() to raw_text.lower() in clean_text), and
               I implemented new features:
